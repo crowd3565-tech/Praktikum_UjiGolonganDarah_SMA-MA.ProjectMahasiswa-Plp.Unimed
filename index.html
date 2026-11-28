@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Lab Virtual Uji Golongan Darah ABO dan Rhesus</title>
+<meta name="description" content="Laboratorium virtual uji golongan darah ABO dan Rhesus untuk kelas XI SMA/MA (Kelompok 6, Pendidikan Biologi FMIPA Unimed).">
+<meta name="theme-color" content="#1b252e">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:ital,wght@0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@500;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="labBg" aria-hidden="true"></canvas>
+
+<div class="app">
+  <header class="hud">
+    <div class="brand"><span class="drop" aria-hidden="true"></span><span>Lab Virtual Golongan Darah <b>ABO &amp; Rhesus</b></span></div>
+    <ol class="steps" id="steps" aria-label="Tahap praktikum"></ol>
+    <button class="hudbtn" id="btnMute" aria-label="Suara efek">🔊</button><button class="hudbtn" id="btnReset" title="Mulai ulang praktikum">↺ Ulang</button>
+  </header>
+
+  <main id="stage" aria-live="polite"></main>
+
+  <footer class="navbar">
+    <button class="btn dark" id="prev">◀ Kembali</button>
+    <p class="status" id="status"></p>
+    <button class="btn" id="next">Lanjut ▶</button>
+  </footer>
+</div>
+
+<div class="modal-wrap" id="modal" hidden>
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="modal-x" id="modalX" aria-label="Tutup">✕</button>
+    <div id="modalBody"></div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" hidden></div>
+
+<!-- laporan untuk dicetak / disimpan sebagai PDF -->
+<section id="report" aria-hidden="true"></section>
+
+<script src="script.js"></script>
+</body>
+</html>
